@@ -2,7 +2,7 @@
 
 ## 2.99.20 — Meme skins, Spell Focus and Spell Power
 
-- **New enemy in Whispering Wood: the Boom Bunny.** A little brown bunny with a stick of dynamite on its back and a sparking fuse. It is frail and hops fast, and if it reaches the nest it explodes for a big hit (and you get no coins for it). It shows up from wave 5. Shoot it first!
+- **New enemy in Whispering Wood: Patrick.** A little brown bunny with a stick of dynamite on its back and a sparking fuse. It is frail and hops fast, and if it reaches the nest it explodes for a big hit (and you get no coins for it). It shows up from wave 5. Shoot it first!
 - **Three new meme skins**, each with its own look, passive, projectile, caw and nest:
   - **Buff Crow:** huge flexing wing muscles and a striped gym sweatband. +25% damage, but 10% slower attack speed (it skipped cardio). Throws dumbbells. Unlock: max out one upgrade.
   - **Knife Crow:** holds a knife across its beak, which glints now and then. +5% critical hit chance, and critical hits deal 40% more damage. Throws knives. Unlock: defeat 2,500 enemies.
